@@ -1,0 +1,24 @@
+1. Login com JWT
+
+- Receber e-mail e senha. CHECK
+- Verificar se o usuário existe. CHECK
+- Gerar um token JWT para autenticação. CHECK
+  
+  2. Cadastro de clientes
+- Cadastrar nome, e-mail e outros dados. CHECK
+- Listar clientes cadastrados. CHECK
+- Buscar cliente pelo ID. CHECK
+  
+  3. Cadastro de destinatários
+- Cadastrar nome e endereço do destinatário. CHECK
+- Listar destinatários. CHECK
+- Buscar destinatário pelo ID. CHECK
+  
+  4. Cadastro de pedidos
+- Cadastrar pedidos. CHECK
+- Associar um pedido a um cliente. CHECK
+- Associar um pedido a um destinatário. CHECK
+- Consultar pedidos cadastrados. CHECK
+
+
+
